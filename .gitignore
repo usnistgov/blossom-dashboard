@@ -31,3 +31,7 @@ z-backups/*
 BloSS@M/*
 Blossom/*
 graphify*/*
+
+.claude/*
+*.pem
+settings.json

@@ -23,7 +23,7 @@ export default function Transaction() {
     } catch (e) {
       let message = `Client Error: ${e}`;
       if (e instanceof AxiosError) {
-        message = `Server Error (${e.code}): ${e.response?.data}`;
+        message = `Server Error (${e.code}): ${JSON.stringify(e.response?.data)}`;
       } else {
         message = `Non-Axios Server Error: (${JSON.stringify(e,null,2)})`;
       }
